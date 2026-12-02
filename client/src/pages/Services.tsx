@@ -6,7 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SectionReveal from "@/components/SectionReveal";
 import SEOHead from "@/components/SEOHead";
-import { IMAGES, SERVICES, BUSINESS } from "@/lib/constants";
+import { IMAGES, SERVICES, BUSINESS, UK_AIR_FREIGHT_CUTOFF } from "@/lib/constants";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Plane, Ship, Package, FileCheck, ArrowRight, Check } from "lucide-react";
@@ -27,7 +27,7 @@ const SERVICE_IMAGES = [
 
 const SERVICE_DETAILS = [
   {
-    extra: "Our air freight service is the fastest way to get your goods to Nigeria. Parcels are collected from your location in London (free of charge), professionally repackaged at our Bow warehouse, and shipped via air cargo. You'll receive a tracking number to monitor your shipment every step of the way. Transit time to Lagos is 7–10 working days from dispatch, with deliveries to other states taking an additional 2–3 days. Rates start from £65 for shipments up to 8kg, then £6.50/kg plus £15 handling fee for heavier items.",
+    extra: `Our air freight service is the fastest way to get your goods to Nigeria. Parcels are collected from your location in London (free of charge), professionally repackaged at our Bow warehouse, and shipped via air cargo. You'll receive a tracking number to monitor your shipment every step of the way. Transit time to Lagos is 7–10 working days from dispatch, with deliveries to other states taking an additional 2–3 days. ${UK_AIR_FREIGHT_CUTOFF} Rates start from £65 for shipments up to 8kg, then £6.50/kg plus £15 handling fee for heavier items.`,
   },
   {
     extra: "Sea freight is the cost-effective choice for heavy, bulky, or large-volume shipments. We handle vehicles, appliances, furniture, and commercial goods. Choose between full container load (FCL) or shared container options depending on your cargo size. Our team manages all documentation and coordinates with our partners at Nigerian ports for smooth clearance.",

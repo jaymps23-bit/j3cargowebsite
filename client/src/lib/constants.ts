@@ -13,6 +13,8 @@ export const BUSINESS = {
   facebook: "https://www.facebook.com/J3CargoServices/",
 } as const;
 
+export const UK_AIR_FREIGHT_CUTOFF = "UK air freight intake closes every Wednesday at 12 noon UK time.";
+
 export const IMAGES = {
   logo: "/logo.png",
   hero: "https://d2xsxph8kpxj0f.cloudfront.net/310519663398925180/diKjdrMj3DyVftmArVy6xQ/hero-banner-M9GiCtgN6YNRH5xLFH2VBn.webp",
@@ -96,7 +98,7 @@ export const PROCESS_STEPS = [
 export const FAQ_DATA = [
   {
     question: "How long does air freight take to Nigeria?",
-    answer: "Air freight from the UK to Lagos takes 7–10 working days from dispatch. For destinations outside Lagos, add an additional 2–3 days. We provide real-time tracking so you can monitor your shipment every step of the way.",
+    answer: `Air freight from the UK to Lagos takes 7–10 working days from dispatch. For destinations outside Lagos, add an additional 2–3 days. ${UK_AIR_FREIGHT_CUTOFF} We provide real-time tracking so you can monitor your shipment every step of the way.`,
   },
   {
     question: "What is the minimum cargo weight for air freight?",

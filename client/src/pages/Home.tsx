@@ -12,7 +12,7 @@ import QuoteForm from "@/components/QuoteForm";
 import SectionReveal from "@/components/SectionReveal";
 import SEOHead from "@/components/SEOHead";
 import { OrganizationSchema, LocalBusinessSchema, ServiceSchema } from "@/components/StructuredData";
-import { IMAGES, SERVICES, PROCESS_STEPS, FAQ_DATA, BUSINESS } from "@/lib/constants";
+import { IMAGES, SERVICES, PROCESS_STEPS, FAQ_DATA, BUSINESS, UK_AIR_FREIGHT_CUTOFF } from "@/lib/constants";
 import { useState } from "react";
 import { Star, Quote } from "lucide-react";
 
@@ -61,9 +61,10 @@ export default function Home() {
               UK to Nigeria Shipping —{" "}
               <span className="text-sky">Fast, Reliable, Stress-Free</span>
             </h1>
-            <p className="text-white/80 text-lg md:text-xl leading-relaxed mb-8 max-w-xl">
+            <p className="text-white/80 text-lg md:text-xl leading-relaxed mb-3 max-w-xl">
               Air freight to Lagos takes 7–10 working days from dispatch, plus 2–3 days outside Lagos. Flat rate £65 up to 8kg. Sea freight for heavy cargo. Free London collection. Customs cleared and delivered to any address in Nigeria.
             </p>
+            <p className="text-white font-semibold mb-8 max-w-xl">{UK_AIR_FREIGHT_CUTOFF}</p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contact">
                 <Button size="lg" className="bg-sky hover:bg-sky-dark text-navy-dark font-bold text-base px-8 py-6">
