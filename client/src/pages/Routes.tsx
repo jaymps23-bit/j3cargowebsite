@@ -16,7 +16,7 @@ const ROUTES = [
     title: "UK → Nigeria",
     description: "Our flagship route. Fast, reliable, and cost-effective.",
     airFreight: {
-      timeline: "7–10 days to Lagos",
+      timeline: "7–10 working days to Lagos from dispatch",
       pricing: "From £65 (up to 8kg)",
       features: ["Real-time tracking", "Free London collection", "Door-to-door delivery"],
     },

@@ -39,10 +39,10 @@ export const SERVICES = [
   {
     id: "air-freight",
     title: "Air Freight",
-    shortDesc: "5–7 working days to Lagos",
-    description: "Swift and secure air freight from the UK to Nigeria. Your parcels arrive in Lagos within 5–7 working days, with door-to-door tracking every step of the way.",
+    shortDesc: "7–10 working days to Lagos from dispatch",
+    description: "Swift and secure air freight from the UK to Nigeria. Delivery to Lagos takes 7–10 working days from dispatch, with door-to-door tracking every step of the way.",
     icon: "Plane",
-    features: ["5–7 day delivery to Lagos", "Real-time tracking", "Free collection in London", "Door-to-door service"],
+    features: ["7–10 working days to Lagos from dispatch", "Real-time tracking", "Free collection in London", "Door-to-door service"],
   },
   {
     id: "sea-freight",
@@ -96,7 +96,7 @@ export const PROCESS_STEPS = [
 export const FAQ_DATA = [
   {
     question: "How long does air freight take to Nigeria?",
-    answer: "Air freight from the UK to Lagos takes 7–10 working days. For destinations outside Lagos, add an additional 2–3 days. We provide real-time tracking so you can monitor your shipment every step of the way.",
+    answer: "Air freight from the UK to Lagos takes 7–10 working days from dispatch. For destinations outside Lagos, add an additional 2–3 days. We provide real-time tracking so you can monitor your shipment every step of the way.",
   },
   {
     question: "What is the minimum cargo weight for air freight?",

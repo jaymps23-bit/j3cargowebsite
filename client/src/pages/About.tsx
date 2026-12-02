@@ -109,7 +109,7 @@ export default function About() {
         <div className="container">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             {[
-              { number: "5–7", label: "Days to Lagos" },
+              { number: "7–10", label: "Working days to Lagos from dispatch" },
               { number: "37", label: "Nigerian States Covered" },
               { number: "24/7", label: "WhatsApp Support" },
               { number: "Free", label: "London Collection" },

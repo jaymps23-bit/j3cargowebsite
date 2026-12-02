@@ -136,7 +136,7 @@ export function ServiceSchema() {
             "@type": "Service",
             name: "Air Freight UK to Nigeria",
             description:
-              "Fast air freight shipping from UK to Nigeria in 5-7 working days",
+              "UK-to-Lagos air freight takes 7–10 working days from dispatch",
           },
           priceSpecification: {
             "@type": "PriceSpecification",

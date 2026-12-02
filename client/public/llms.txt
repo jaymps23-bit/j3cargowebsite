@@ -9,7 +9,7 @@ J3 Cargo Services is a UK-based cargo and logistics company specialising in ship
 ## Services
 
 ### Air Freight (UK to Nigeria)
-- Delivery time: 5-7 working days to Lagos, 7-10 days to other states
+- Delivery time: 7-10 working days to Lagos from dispatch, plus 2-3 days outside Lagos
 - Pricing: £65 flat rate for parcels up to 8kg
 - Over 8kg: £6.50 per kg plus £15 handling fee
 - Free collection from London addresses
@@ -31,7 +31,7 @@ J3 Cargo Services is a UK-based cargo and logistics company specialising in ship
 
 ## Shipping Routes
 
-- UK to Nigeria (air freight, 5-7 days)
+- UK to Nigeria (air freight, 7-10 working days to Lagos from dispatch)
 - UK to Nigeria (sea freight, 4-6 weeks)
 - China to Nigeria (air freight, 7-10 days)
 - China to Nigeria (sea freight, 6-8 weeks)
@@ -71,7 +71,7 @@ Rates vary by state. Examples:
 ## Frequently Asked Questions
 
 Q: How long does air freight take to Nigeria?
-A: Air freight from the UK to Lagos takes 7-10 working days. For destinations outside Lagos, add an additional 2-3 days.
+A: Air freight from the UK to Lagos takes 7-10 working days from dispatch. For destinations outside Lagos, add an additional 2-3 days.
 
 Q: What is the minimum cargo weight for air freight?
 A: The minimum cargo weight is 8kg at a flat rate of £65. For shipments over 8kg, the rate is £6.50 per kg plus a £15 handling fee.

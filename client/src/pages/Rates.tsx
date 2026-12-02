@@ -109,7 +109,7 @@ export default function Rates() {
           <div className="flex items-start gap-3">
             <Info className="w-5 h-5 text-sky shrink-0 mt-0.5" />
             <p className="text-sm text-foreground/80">
-              Rates shown are for <strong>air freight</strong> per kilogram. A flat rate of <strong>£65</strong> applies for shipments up to 8kg. A <strong>£15 handling fee</strong> applies to all shipments above 8kg. Delivery to Lagos takes 7–10 working days; outside Lagos takes an additional 2–3 days. For sea freight or hazardous materials, please <Link href="/contact" className="text-navy font-medium underline">contact us</Link>.
+              Rates shown are for <strong>air freight</strong> per kilogram. A flat rate of <strong>£65</strong> applies for shipments up to 8kg. A <strong>£15 handling fee</strong> applies to all shipments above 8kg. UK air freight to Lagos takes 7–10 working days from dispatch; outside Lagos takes an additional 2–3 days. For sea freight or hazardous materials, please <Link href="/contact" className="text-navy font-medium underline">contact us</Link>.
             </p>
           </div>
         </div>
